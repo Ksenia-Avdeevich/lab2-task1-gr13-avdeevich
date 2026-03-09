@@ -1,11 +1,25 @@
 # Overview
+ 
+The letter and sentences are passed as command-line arguments.  
+Built and tested in [Repl.it](https://repl.it) as part of Lab №2.
 
-It is public template of assignment `"labrabota 3"` for FPMI students
+
+# Author
+
+**Avdeevich Ksenia**, group 13
 
 # Usage
 
-Please, edit README and add some details, as instance **{add your last name, first name and group number}**.
+```bash
+gcc -o labrabota2-1 src/main.c
+./labrabota2-1 <letter> <sentence1> [sentence2] ...
+```
+
 
 # Building
 
-Please, import repository and use for repl.it project, which is defined in the assignment "labrabota 3".
+The project is configured via `.replit`. To build manually:
+
+```bash
+gcc -o labrabota2-1 src/main.c
+```
