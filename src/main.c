@@ -2,7 +2,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-/* Считает количество вхождений символа chr в строке str */
+/* считает количество вхождений символа chr в строке str */
 int count_char(const char *str, char ch) {
 		int count = 0;
 		while (*str) {
